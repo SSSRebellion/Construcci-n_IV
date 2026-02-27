@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\telefono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:telefono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|c:\\users\\estudiantes\\downloads\\taller1\\taller_poo\\accesorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3565F59-0369-48CA-A4A3-5214BEF7BBA2}|Taller_POO.csproj|solutionrelative:accesorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tienda.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Tienda.cs",
+              "RelativeDocumentMoniker": "Tienda.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Tienda.cs",
+              "RelativeToolTip": "Tienda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:18:12.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Telefono.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Telefono.cs",
+              "RelativeDocumentMoniker": "Telefono.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Telefono.cs",
+              "RelativeToolTip": "Telefono.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:18:11.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Producto.cs",
+              "RelativeDocumentMoniker": "Producto.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Producto.cs",
+              "RelativeToolTip": "Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:18:08.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Laptop.cs",
+              "RelativeDocumentMoniker": "Laptop.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Laptop.cs",
+              "RelativeToolTip": "Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:18:07.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Accesorio.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Accesorio.cs",
+              "RelativeDocumentMoniker": "Accesorio.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Accesorio.cs",
+              "RelativeToolTip": "Accesorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:18:06.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ESTUDIANTES\\Downloads\\Taller1\\Taller_POO\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:33:47.932Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
